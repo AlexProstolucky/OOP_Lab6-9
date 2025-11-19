@@ -74,9 +74,6 @@ while (true)
             break;
     }
 
-    
-    
-    
     Console.WriteLine("\n\nНатисни будь-яку клавішу, щоб повернутися в меню...");
     Console.ReadKey();
 }
